@@ -1,4 +1,4 @@
-# Contributing to the Propeller Repository
+## Contributing to the Propeller Repository
 Want to contribute to the Propeller repository?
 1. Go to the [repository page](https://github.com/parallaxinc/propeller) and fork the repository to your own GitHub account.
 
