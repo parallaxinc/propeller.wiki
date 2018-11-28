@@ -2,7 +2,7 @@
 Want to contribute to the Propeller repository?
 1. Go to the [repository page](https://github.com/parallaxinc/propeller) and fork the repository to your own GitHub account.
 
-  ![Fork Repository](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/Fork.jpg)
+  ![Fork Repository](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/fork.jpg)
 
 2. Clone your fork to your local system.
 
