@@ -9,10 +9,31 @@ Want to contribute to the Propeller repository?  There are two ways you can help
 
   ![Clone Repository](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/clone.jpg)
 
-3. Make your enhancements, view/verify locally, then use Git to commit and push them back to your fork.
+3. Add Parallax Propeller repo to your local repo's *remote* list as __upstream__
+      ```
+      $ git remote add upstream https://github.com/parallaxinc/propeller
+      ```
+4. Make your enhancements, view/verify locally, then use Git to commit and push them back to your fork.
+    ```
+    <make changes and verify, then...>
+    $ git add --all
+    $ git commit -m "helpful comments"
+    $ git push origin master
+    ```
 
-4. Submit a PR of your changes for Parallax to review and merge.
+5. Submit a PR of your changes for Parallax to review and merge.
 
   ![New Pull Request](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/new_pull_request.jpg)
+
+#### TIP:
+Make sure you resync your fork to the upstream to stay up-to-date:
+
+*Assuming your local repo uses the nicknames __origin__ (for your fork [the default]) and __upstream__ (for the Parallax Propeller repo)*
+
+```
+$ git pull upstream master
+$ git push origin master
+```
+
 ### Method 2
 1. Email your suggestions or contributions to [PropGit](mailto:developer+github@parallax.com?subject=Propeller+Repository+Contribution) with a clear explanation of what is included.
