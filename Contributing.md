@@ -1,6 +1,6 @@
 ## Contributing to the Propeller Repository
-Want to contribute to the Propeller repository?  There are two ways you can help; choose whichever you like.
-### Method 1 (recommended)
+Want to contribute to the Propeller repository?  ***Please do!***  There are three ways you can help; choose whichever you like.
+### Method 1 (recommended) - Git + GitHub User
 1. Go to the [repository page](https://github.com/parallaxinc/propeller) and fork the repository to your own GitHub account.
 
   ![Fork Repository](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/fork.jpg)
@@ -35,5 +35,9 @@ $ git pull upstream master
 $ git push origin master
 ```
 
-### Method 2
+### Method 2 - Non-Git User
+1. Archive (zip up) your contribution and submit it as a [new issue](https://github.com/parallaxinc/propeller/issues/new/choose) with a clear explanation of what is included.
+
+
+### Method 3 - Non-Git User
 1. Email your suggestions or contributions to [PropGit](mailto:developer+github@parallax.com?subject=Propeller+Repository+Contribution) with a clear explanation of what is included.
