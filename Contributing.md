@@ -1,5 +1,15 @@
 ## Contributing to the Propeller Repository
-Want to contribute to the Propeller repository?  ***Please do!***  There are three ways you can help; choose whichever you like.
+Want to contribute to the Propeller repository?  ***Please do!***  
+
+Whether you want to submit a Propeller object, links to resources, or suggestions, the process is similar.
+
+There are three ways you can help; choose whichever you like (documented below).
+
+### Video - Submitting
+Here's an explanatory video about submitting Propeller Objects:
+
+[![Submit Object](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/submitting_video.jpg)](https://www.youtube.com/watch?time_continue=169&v=Gpe04o-eGUE&feature=emb_logo)
+
 ### Method 1 (recommended) - Git + GitHub User
 1. Go to the [repository page](https://github.com/parallaxinc/propeller) and fork the repository to your own GitHub account.
 
