@@ -1,14 +1,13 @@
 ## Contributing to the Propeller Repository
-Want to contribute to the Propeller repository?  ***Please do!***  
+Want to contribute to the Propeller repository?  ***Please do!***  We welcome helpful resources like objects, and links to projects, articles, and discussions.
 
-Whether you want to submit a Propeller object, links to resources, or suggestions, the process is similar.
-
-There are three ways you can help; choose whichever you like (documented below).
-
-### Video - Submitting
+#### Contribution Video
 Here's an explanatory video about submitting Propeller Objects:
 
 [![Submit Object](https://raw.githubusercontent.com/parallaxinc/propeller/master/docs/assets/submitting_video.jpg)](https://www.youtube.com/watch?time_continue=169&v=Gpe04o-eGUE&feature=emb_logo)
+
+## Three Ways to Contribute
+Whether you want to submit a Propeller object, links to resources, or suggestions, the process is similar and there are are three ways you can participate; choose whichever you like.
 
 ### Method 1 (recommended) - Git + GitHub User
 1. Go to the [repository page](https://github.com/parallaxinc/propeller) and fork the repository to your own GitHub account.
@@ -46,8 +45,8 @@ $ git push origin master
 ```
 
 ### Method 2 - Non-Git User
-1. Archive (zip up) your contribution and submit it as a [new issue](https://github.com/parallaxinc/propeller/issues/new/choose) with a clear explanation of what is included.
+1. Type your suggestions, or archive (zip up) your contribution (if necessary), and submit it as a [new issue](https://github.com/parallaxinc/propeller/issues/new/choose) with a clear explanation of what is included.
 
 
 ### Method 3 - Non-Git User
-1. Email your suggestions or contributions to [PropGit](mailto:developer+github@parallax.com?subject=Propeller+Repository+Contribution) with a clear explanation of what is included.
+1. Email your suggestions or contributions (archived/zipped up if necessary) to [Parallax Developer](mailto:developer+github@parallax.com?subject=Propeller+Repository+Contribution) with a clear explanation of what is included.
