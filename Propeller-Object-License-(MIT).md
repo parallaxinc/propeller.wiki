@@ -6,9 +6,9 @@ Whoever uses this code may use it free of charge in any manner they choose, both
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 ## MIT License
-The following may be copied/pasted into source.  Variations for formatting/spacing purposes are acceptable as long as terms of use wording remains the same.
+The [Copyright Statement](#copyright-statement) and [Terms Of Use](#terms-of-use) may be copied/pasted into source.  Variations of formatting/spacing are acceptable as long as terms of use wording remains the same.
 
-Remember to replace "_\<items\>_" with appropriate info.
+Remember to replace bracketed items "_\<items\>_" with appropriate info.
 
 ### Copyright Statement
 ```
@@ -17,7 +17,7 @@ Copyright (c) <year> <copyright_holders>
 See end of file for terms of use.
 }}
 ```
-We recommend placing the copyright statement near the top of source code.  The nearby "See end of file..." statement reduces top-of-code clutter and allows the placement of terms of use at the end of the file.
+###### We recommend placing the copyright statement near the top of source code.  The nearby "See end of file..." statement reduces top-of-code clutter and allows placement of terms of use at the end of the file.
 
 ### Terms Of Use
 ```
@@ -43,6 +43,6 @@ We recommend placing the copyright statement near the top of source code.  The n
 +─────────────────────────────────────────────────────────────────────────────────────────+
 }}
 ```
-We recommend placing the terms of use statement at the very end of source code.
+###### We recommend placing the terms of use statement at the very end of source code.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
