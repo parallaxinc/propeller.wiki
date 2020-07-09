@@ -1,12 +1,8 @@
-All source code in the [_libraries*_](https://github.com/parallaxinc/propeller/tree/master/libraries) section of the Parallax Propeller Repository is provided under the [MIT License](#terms-of-use).  Submission of objects to, and downloading of objects from, this Object Exchange repository constitutes your understanding of the [MIT License](#terms-of-use) and acceptance of its terms of use. The license is presented below and should be included in all newly submitted and revised objects.
+All source code in the [_libraries*_](https://github.com/parallaxinc/propeller/tree/master/libraries) folder of the Parallax Propeller Repository is provided under the [MIT License](#terms-of-use).  Submission of objects to, and downloading of objects from, this Object Exchange repository constitutes your understanding of the [MIT License](#terms-of-use) and acceptance of its terms of use. 
 
-###### * The _libraries_ section is also known as the "Propeller Object Exchange," or simply, "the exchange."
+The terms of the license should be included in all newly submitted and revised objects.
 
-## MIT License Paraphrased in Layman's Terms
-
-Whoever uses this code may use it free of charge in any manner they choose, both for commercial and non-commercial uses, so long as the copyright of the code is maintained. The copyright holder assumes no liability for any use of the code.
-
-Still unsure?  See the full [Terms Of Use](#terms-of-use), below, or our [License FAQs](#license-faqs).
+###### * The _libraries_ folder is also known as the "Propeller Object Exchange," or simply, "the exchange."
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 ## MIT License
@@ -51,7 +47,13 @@ See end of file for terms of use.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 
+## What does it mean? (The MIT License Paraphrased in Layman's Terms)
+
+Whoever uses this code may use it free of charge in any manner they choose, both for commercial and non-commercial uses, so long as the copyright of the code is maintained. The copyright holder assumes no liability for any use of the code.
+
 ## License FAQs
+Still unsure?  These frequently asked questions may help.
+
 **Q:** I am submitting a new object or resubmitting an existing object; do I need to include the MIT License in my code?
 
 * **A:** Yes, all objects submitted, whether new or revised, must include the MIT License in the source code.
