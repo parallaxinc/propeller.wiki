@@ -8,8 +8,6 @@ The terms of the license should be included in all newly submitted and revised o
 ## MIT License
 The [Copyright Statement](#copyright-statement) and [Terms Of Use](#terms-of-use) may be copied/pasted into source.  Variations of formatting/spacing are acceptable as long as terms of use wording remains the same.
 
-Remember to replace bracketed items "_\<items\>_" with appropriate info.
-
 ### Copyright Statement
 ```
 {{
@@ -17,6 +15,8 @@ Copyright (c) <year> <copyright_holders>
 See end of file for terms of use.
 }}
 ```
+###### Remember to replace bracketed items "_\<items\>_" with appropriate info.
+
 ###### We recommend placing the copyright statement near the top of source code.  The nearby "See end of file..." statement reduces top-of-code clutter and allows placement of terms of use at the end of the file.
 
 ### Terms Of Use
