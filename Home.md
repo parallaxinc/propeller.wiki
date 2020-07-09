@@ -1,5 +1,5 @@
-# Propeller 2 Development Wiki
-Instructions for using the [Propeller 2 Developers repository](https://github.com/parallaxinc/propeller).
+# Propeller Developer's Wiki
+Instructions for using the [Propeller Developer's repository](https://github.com/parallaxinc/propeller).
 
 ## Contributing
 [[Please contribute|Contributing]]! Parallax welcomes Propeller Community members to contribute to this repository.  
