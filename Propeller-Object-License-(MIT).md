@@ -4,6 +4,8 @@ All source code in the [_libraries_ (a.k.a. Propeller Object Exchange)](https://
 
 Whoever uses this code may use it free of charge in any manner they choose, both for commercial and non-commercial uses, so long as the copyright of the code is maintained. The copyright holder assumes no liability for any use of the code.
 
+Still unsure?  See the full [Terms Of Use](#terms-of-use), below, or our [License FAQs](#license-faqs).
+
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 ## MIT License
 The [Copyright Statement](#copyright-statement) and [Terms Of Use](#terms-of-use) may be copied/pasted into source.  Variations of formatting/spacing are acceptable as long as terms of use wording remains the same.
