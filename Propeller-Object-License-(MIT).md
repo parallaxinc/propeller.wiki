@@ -1,4 +1,6 @@
-All source code in the [_libraries_ (a.k.a. Propeller Object Exchange)](https://github.com/parallaxinc/propeller/tree/master/libraries) section of the Parallax Propeller Repository is provided under the MIT License.  Submission of objects to, and downloading of objects from, this Object Exchange repository constitutes your understanding of the MIT License and acceptance of its terms of use. The license template is presented below and should be included in all newly submitted and revised objects.
+All source code in the [_libraries*_](https://github.com/parallaxinc/propeller/tree/master/libraries) section of the Parallax Propeller Repository is provided under the [MIT License](#terms-of-use).  Submission of objects to, and downloading of objects from, this Object Exchange repository constitutes your understanding of the [MIT License](#terms-of-use) and acceptance of its terms of use. The license is presented below and should be included in all newly submitted and revised objects.
+
+###### * The _libraries_ section is also known as the "Propeller Object Exchange," or simply, "the exchange."
 
 ## MIT License Paraphrased in Layman's Terms
 
